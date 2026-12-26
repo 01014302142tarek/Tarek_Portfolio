@@ -165,6 +165,22 @@
       ],
       "playStoreUrl": null,
       "githubUrl": null
+    },
+    {
+      "title": "PDFForge - In-Browser PDF Workshop",
+      "description": "Built a browser-only PDF workshop: 22 tools for merging, splitting, compressing, signing, OCR and converting PDFs. Every file is processed on the device and never uploaded to a server.",
+      "imageUrl": "assets/images/project_pdfforge.jpeg",
+      "technologies": [
+        "pdf-lib",
+        "pdf.js",
+        "JSZip",
+        "mammoth",
+        "tesseract.js",
+        "html2canvas",
+        "arabic-reshaper"
+      ],
+      "playStoreUrl": null,
+      "githubUrl": "https://pdf-forge-pi.vercel.app"
     }
   ],
   "certificates": [
